@@ -1,4 +1,4 @@
-Seven Nutrition announced today that [http://www.scoop.it/t/chris-oyolokor](Chris Oyolokor) will sit as the company’s first CEO. He will join Kaleb Coleman and Nick Ammons as core executives of the health company located in Austin, TX.
+Seven Nutrition announced today that Chris Oyolokor will sit as the company’s first CEO. He will join Kaleb Coleman and Nick Ammons as core executives of the health company located in Austin, TX.
 
 “After a quick start into the health and nutrition industry, Seven Nutrition’s need for an experienced leader have become paramount to its continued growth and success.” said Nick Ammons. “Chris has a track of strong leadership and unmatched talent when it comes to early stage growth of companies… Specifically when it comes to online companies.”
 
